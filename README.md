@@ -2,6 +2,7 @@ Here are some of my past and ongoing projects, which I think are pretty cool. No
 
 **I am the main developer for** (more recent projects are listed first):
 
++ [iphone-vlogify](https://github.com/biona001/iphone-vlogify): Turn your travel photos and videos into vlog-style location captions
 + [sweepystats](https://github.com/biona001/sweepystats): Python package implementing the statistical sweep operation
 + [RootCauseDiscovery](https://github.com/Jinzhou-Li/RootCauseDiscovery): Python and Julia package for detecting disease-causing genes in rare disease patients from gene expression data
 + [GhostKnockoffGWAS](https://github.com/biona001/GhostKnockoffGWAS): Package for performing knockoff-based analysis for GWAS summary statistics data
