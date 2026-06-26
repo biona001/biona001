@@ -6,8 +6,8 @@ Here are some of my past and ongoing projects, which I think are pretty cool. No
 + [iphone-vlogify](https://github.com/biona001/iphone-vlogify): Turn your travel photos and videos into vlog-style location captions
 + [sweepystats](https://github.com/biona001/sweepystats): Python package implementing the statistical sweep operation
 + [RootCauseDiscovery](https://github.com/Jinzhou-Li/RootCauseDiscovery): Python and Julia package for detecting disease-causing genes in rare disease patients from gene expression data
-+ [GhostKnockoffGWAS](https://github.com/biona001/GhostKnockoffGWAS): Package for performing knockoff-based analysis for GWAS summary statistics data
-+ [Ghostbasil.jl](https://github.com/biona001/Ghostbasil.jl): (WIP) Provides Julia wrappers to the C++ code of [ghostbasil](https://github.com/JamesYang007/ghostbasil)
++ [CITLasso](https://github.com/biona001/CITLasso): Package for performing knockoff-based analysis for GWAS summary statistics data
++ [Ghostbasil.jl](https://github.com/biona001/Ghostbasil.jl): Provides Julia wrappers to the C++ code of [ghostbasil](https://github.com/JamesYang007/ghostbasil)
 + [Knockoffs.jl](https://github.com/biona001/Knockoffs.jl): Implements the knockoff filter framework for variable selection, which performs conditional independence testing and controls the FDR (false discovery rate)
 + [groupknockoffs](https://github.com/biona001/groupknockoff): Simple app to solve group knockoff optimization, without Julia installed!
 + [EasyLD.jl](https://github.com/biona001/EasyLD.jl): Julia utilities for downloading and reading LD (linkage disequilibrium) matrices stored in Hail's `BlockMatrix` format
