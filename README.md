@@ -1,9 +1,12 @@
-Here are some of my past and ongoing projects, which I think are pretty cool. Not all projects are being actively developed, but I will certainly respond to issues and pull requests. 
+I love coding. For many years, it was both a hobby and arguably the bulk of my job. However, as of late 2026, I no longer write code myself. This page is a collection of my past and ongoing projects, but on a personal level, I find it important/interesting to distinguish between software I wrote (by hand, as a human) and those I built with AI. They are therefore separated below, as much for myself as for anyone visiting this page. 
 
-**I am the main developer for** (more recent projects are listed first):
+**Projects I lead with AI**
+
++ [iphone-vlogify](https://github.com/biona001/iphone-vlogify): Turn your travel photos and videos into vlog-style location captions
+
+**I am the main developer for** (for which I wrote by hand):
 
 + [LocalKnocks](https://github.com/pmgblz/LocalKnocks): Detects local/context-specific associations while controlling the FDR in GWAS
-+ [iphone-vlogify](https://github.com/biona001/iphone-vlogify): Turn your travel photos and videos into vlog-style location captions
 + [sweepystats](https://github.com/biona001/sweepystats): Python package implementing the statistical sweep operation
 + [RootCauseDiscovery](https://github.com/Jinzhou-Li/RootCauseDiscovery): Python and Julia package for detecting disease-causing genes in rare disease patients from gene expression data
 + [CITLasso](https://github.com/biona001/CITLasso): Package for performing knockoff-based analysis for GWAS summary statistics data
@@ -19,14 +22,14 @@ Here are some of my past and ongoing projects, which I think are pretty cool. No
 + [VCFTools.jl](https://github.com/OpenMendel/VCFTools.jl): Julia utilities for handling VCF (Variant Call Format) files
 + [fastPHASE.jl](https://github.com/biona001/fastPHASE.jl): Julia wrapper for the famous [fastPHASE](https://stephenslab.uchicago.edu/software.html#fastphase) genetics software. The primary use case is to allow the original program to run on binary PLINK data.
 
-**I am a contributor for** (at least 5 commits):
+I have also made significant contributions (by hand) to:
 
 + [bge_analysis](https://github.com/atgu/bge_analysis): Python, R, and Julia code for imputation and quality control scripts used for the blended genome-exome (BGE) data. 
 + [QuasiCopula.jl](https://github.com/OpenMendel/QuasiCopula.jl): Implements a new class of distribution (Quasi-Copulas) that captures correlation among non-Gaussian random variables efficiently
 + [SnpArrays.jl](https://github.com/OpenMendel/SnpArrays.jl): Julia package for handling binary PLINK formatted data. It has the **fastest** (matrix)-(vector) multiplication routine for compressed PLINK files as far as I know.
 + [MendelKinship.jl](https://github.com/OpenMendel/MendelKinship.jl): Calculates various empirical and theoretical kinship coefficients, based on pedigree or genotype data.
 
-I enjoy sharing my knowledge with others, so here are a few tutorials I made:
+Finally, I enjoy sharing my knowledge with others, so here are a few tutorials I made:
 
 + [Interfacing Julia with R/Python/C++](https://github.com/biona001/teaching/blob/master/2024_julia_in_pyRCpp/slides.pdf) (as of early 2024)
 + [A general introduction to Julia](https://github.com/biona001/teaching/blob/master/2022_Julia_tutorial/5.12.2022.julia.ipynb) (2022 version)
