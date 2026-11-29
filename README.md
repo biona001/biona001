@@ -1,4 +1,4 @@
-I love coding. Unfortunately, as of late 2026, I no longer write code myself. I still build software, but building software and writing code have (somehow) become different activities. Having enjoyed the latter for many years, I find it meaningful on a personal level to preserve this distinction. My past and ongoing projects are therefore separated below according to how they were created, as much for myself as for anyone visiting this page.
+Here are some of my past and ongoing projects, which I think are pretty cool. I've separated them into projects I coded by hand and those I built with AI (mostly for my own sentimental reasons). Not all projects are being actively developed, but I will certainly respond to issues and pull requests.
 
 **Projects I lead with AI**
 
