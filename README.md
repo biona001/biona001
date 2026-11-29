@@ -1,10 +1,10 @@
-I love coding. For many years, it was both a hobby and arguably the bulk of my job. However, as of late 2026, I no longer write code myself. This page is a collection of my past and ongoing projects, but on a personal level, I find it important/interesting to distinguish between software I wrote (by hand, as a human) and those I built with AI. They are therefore separated below, as much for myself as for anyone visiting this page. 
+I love coding. Unfortunately, as of late 2026, I no longer write code myself. I still build software, but building software and writing code have (somehow) become different activities. Having enjoyed the latter for many years, I find it meaningful on a personal level to preserve this distinction. My past and ongoing projects are therefore separated below according to how they were created, as much for myself as for anyone visiting this page.
 
 **Projects I lead with AI**
 
 + [iphone-vlogify](https://github.com/biona001/iphone-vlogify): Turn your travel photos and videos into vlog-style location captions
 
-**I am the main developer for** (for which I wrote by hand):
+**Projects I developed by hand**:
 
 + [LocalKnocks](https://github.com/pmgblz/LocalKnocks): Detects local/context-specific associations while controlling the FDR in GWAS
 + [sweepystats](https://github.com/biona001/sweepystats): Python package implementing the statistical sweep operation
@@ -22,7 +22,7 @@ I love coding. For many years, it was both a hobby and arguably the bulk of my j
 + [VCFTools.jl](https://github.com/OpenMendel/VCFTools.jl): Julia utilities for handling VCF (Variant Call Format) files
 + [fastPHASE.jl](https://github.com/biona001/fastPHASE.jl): Julia wrapper for the famous [fastPHASE](https://stephenslab.uchicago.edu/software.html#fastphase) genetics software. The primary use case is to allow the original program to run on binary PLINK data.
 
-I have also made significant contributions (by hand) to:
+Other projects I contributed to (by hand):
 
 + [bge_analysis](https://github.com/atgu/bge_analysis): Python, R, and Julia code for imputation and quality control scripts used for the blended genome-exome (BGE) data. 
 + [QuasiCopula.jl](https://github.com/OpenMendel/QuasiCopula.jl): Implements a new class of distribution (Quasi-Copulas) that captures correlation among non-Gaussian random variables efficiently
