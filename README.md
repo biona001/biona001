@@ -2,6 +2,7 @@ Here are some of my past and ongoing projects, which I think are pretty cool. I'
 
 **Projects I lead with AI**
 
++ [susieLMM](https://github.com/genentech/susieLMM): Sparse Bayesian regression accounting for sample correlation
 + [iphone-vlogify](https://github.com/biona001/iphone-vlogify): Turn your travel photos and videos into vlog-style location captions
 
 **Projects I developed by hand**:
